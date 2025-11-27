@@ -1,0 +1,23 @@
+numbers = []
+
+for hi in range(1, 21):
+    numbers.append(hi)
+
+
+print(numbers)
+
+total = sum(numbers)
+print(total)
+
+numbers.reverse()
+print(numbers)
+
+for woah in range(50, 55):
+    numbers.append(woah)
+
+print(numbers)
+
+print(total)
+
+total2 = sum(numbers)
+print(total2)
