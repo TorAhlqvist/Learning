@@ -1,0 +1,8 @@
+def load_wordlist(filename):
+    with open(filename, "r", encoding="utf-8") as f:
+        lines = f.readlines()
+        words = [line.strip() for line in lines if line.strip()]
+    return words
+
+wordlist = load_wordlist("input.txt")
+print(wordlist)
